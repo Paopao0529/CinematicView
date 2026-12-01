@@ -56,11 +56,12 @@
 
 ## 从源码构建
 
-需要 JDK 25 + Gradle（Loom 1.17）：
+需要 **JDK 25** 与 **Gradle 8.14+**（Loom 1.17）。仓库里没有提交 gradle wrapper 的二进制 jar，先在工程根目录生成一次，之后就能用 `./gradlew`：
 
 ```bash
-./gradlew build      # 产物在 build/libs/
-./gradlew runClient  # 开发客户端
+gradle wrapper --gradle-version 8.14   # 只需第一次
+./gradlew build                        # 产物在 build/libs/
+./gradlew runClient                    # 开发客户端
 ```
 
 26.3 客户端已不再混淆，`build.gradle` 里用 `loom.officialMojangMappings()` 即可直接对上源码里的类名与方法名，不需要 refmap。
