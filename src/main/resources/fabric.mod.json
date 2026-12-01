@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "cinematicview",
+  "version": "1.9.30",
+  "name": "电影视角 Cinematic View",
+  "description": "长时间不操作后自动切到环绕玩家的电影机位：镜头慢速环绕、轻微漂浮、隐藏 HUD 并加电影黑边，任何键鼠操作立刻恢复第一人称。纯客户端模组，Minecraft 26.3 专用。",
+  "authors": [
+    "Doubao"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.cinematicview.CinematicViewClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "cinematicview.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

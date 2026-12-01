@@ -1,0 +1,30 @@
+# 构建产物
+build/
+build_out/
+classes/
+out/
+*.jar
+
+# Gradle
+.gradle/
+gradlew
+gradlew.bat
+gradle/wrapper/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# 运行目录与日志
+run/
+logs/
+crash-reports/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+__MACOSX/

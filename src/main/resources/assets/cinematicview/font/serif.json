@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "cinematicview:font/serif_z.png",
+      "ascent": 13,
+      "height": 16,
+      "chars": [
+        "Z"
+      ]
+    }
+  ]
+}

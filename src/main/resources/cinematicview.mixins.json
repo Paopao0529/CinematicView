@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "com.cinematicview.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "CameraAccessor",
+    "CameraMixin",
+    "ChatComponentMixin",
+    "GuiMixin"
+  ]
+}
